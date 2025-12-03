@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="launcher">
+  <schema id="org.gnome.shell.extensions.launcher" path="/org/gnome/shell/extensions/launcher/">
+    <key name="toggle-launcher" type="as">
+      <default><![CDATA[['<Super>z']]]></default>
+      <summary>Toggle Launcher</summary>
+      <description>Keybinding to toggle the launcher.</description>
+    </key>
+  </schema>
+</schemalist>

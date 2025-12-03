@@ -1,0 +1,75 @@
+/* ModalDialog'un arka planı (Tüm ekranı kaplayan karartma) */
+/* ModalDialog bunu otomatik yapıyor ama özelleştirmek istersek: */
+/* .modal-dialog-linked-button { ... } gibi sistem sınıfları var */
+
+/* Ana Pencere (Dış Kutu) */
+.launcher-dialog {
+    background-color: #2e3440;
+    border-radius: 16px;
+    border: 1px solid #4c566a;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+    /* Varsayılan padding'i ezelim */
+    padding: 0; 
+}
+
+/* İçerik Kutusu (Artık arka planı yok) */
+.launcher-box {
+    padding: 20px;
+    spacing: 10px;
+    width: 600px;
+}
+
+/* Başlık */
+.launcher-title {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #eceff4;
+    margin-bottom: 10px;
+}
+
+/* Kapat Butonu */
+.launcher-close-button {
+    background-color: #bf616a;
+    color: white;
+    border-radius: 5px;
+    padding: 4px 12px;
+    font-weight: bold;
+}
+
+.launcher-close-button:hover {
+    background-color: #d08770;
+}
+
+/* Arama Kutusu */
+.launcher-entry {
+    font-size: 1.2em;
+    padding: 8px;
+    color: #eceff4;
+    caret-color: #88c0d0;
+    selection-background-color: #88c0d0;
+    selected-color: #2e3440;
+}
+
+/* Sonuçlar */
+.launcher-results {
+    margin-top: 10px;
+    spacing: 5px;
+}
+
+.launcher-result-item {
+    font-size: 1.1em;
+    padding: 8px;
+    color: #d8dee9;
+    border-radius: 6px;
+    spacing: 12px;
+}
+
+.launcher-result-item.selected {
+    background-color: #4c566a;
+    color: #88c0d0;
+    font-weight: bold;
+}
+
+.launcher-result-icon {
+    padding-right: 5px;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Launcher",
+  "description": "A minimal, keyboard-driven application launcher for GNOME.",
+  "uuid": "launcher@osmancoskun.com",
+  "url": "https://osmancoskun.com",
+  "settings-schema": "org.gnome.shell.extensions.launcher",
+  "shell-version": [
+    "48"
+  ],
+  "version": 1
+}
