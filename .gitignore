@@ -1,0 +1,23 @@
+# GNOME Shell Extension compiled files
+schemas/gschemas.compiled
+*.mo
+*.gmo
+
+# Editor directories and files
+.cursor/
+.vscode/
+.idea/
+*~
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Node modules (if used in future)
+node_modules/
+
+# Build artifacts (if using meson/make)
+_build/
+build/
+
