@@ -16,7 +16,7 @@
 .launcher-box {
     padding: 20px;
     spacing: 10px;
-    width: 600px;
+    width: 800px;
 }
 
 /* Başlık */
@@ -58,10 +58,10 @@
 
 .launcher-result-item {
     font-size: 1.1em;
-    padding: 8px;
+    padding: 6px;
     color: #d8dee9;
     border-radius: 6px;
-    spacing: 12px;
+    spacing: 10px;
 }
 
 .launcher-result-item.selected {
